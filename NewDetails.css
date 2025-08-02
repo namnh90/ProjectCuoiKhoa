@@ -1,0 +1,621 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+@media (min-width:460px) and (max-width:2500px) {
+    .navbar {
+        max-width: 1440px;
+        width: 100%;
+        height: 54px;
+        padding-top: 7px;
+        padding-bottom: 7px;
+        padding-left: 200px;
+        padding-right: 200px;
+        background-color: #16232D;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+
+        .navbar-menu-text {
+            font-weight: 600px;
+            font-size: 14px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+        }
+
+        .navbar-menu {
+            max-width: 564px;
+            width: 100%;
+            height: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            .navbar-menu-article {
+                max-width: 74px;
+                width: 100%;
+                height: 24px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+        }
+
+        .navbar-signinbox {
+            max-width: 187px;
+            width: 100%;
+            height: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            .navbar-signinbox-signin {
+                max-width: 120px;
+                width: 100%;
+                height: 40px;
+                padding-left: 14px;
+                padding-right: 14px;
+                padding-top: 8px;
+                padding-bottom: 8px;
+                display: flex;
+                justify-content: space-evenly;
+                align-items: center;
+            }
+
+            .navbar-signinbox-language {
+                max-width: 69px;
+                width: 100%;
+                height: 24px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+            }
+        }
+
+    }
+
+    .header {
+        max-width: 1440px;
+        width: 100%;
+        height: 195px;
+        background-color: #0B0C10;
+        padding-left: 124px;
+        padding-right: 124px;
+        padding-top: 0px;
+        padding-bottom: 0px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: start;
+
+    }
+
+    .midview {
+        position: relative;
+        max-width: 1440px;
+        width: 100%;
+        height: 3446px;
+        background-color: #0B0C10;
+        display: flex;
+        justify-content: space-around;
+
+        .midview-main {
+            top: 0px;
+            max-width: 1200px;
+            width: 100%;
+            height: 3445px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            .midview-main-img {
+                max-width: 1200px;
+                width: 100%;
+                height: 472px;
+                object-fit: cover;
+                margin-bottom: 56px;
+            }
+
+            .midview-main-boxtext {
+                max-width: 713px;
+                width: 100%;
+                font-weight: 300;
+                font-size: 22px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                color: white;
+                margin-top: 0px;
+            }
+
+            .midview-main-img1 {
+                max-width: 717px;
+                width: 100%;
+                height: 327px;
+                object-fit: cover;
+            }
+
+            .midview-main-title {
+                max-width: 713px;
+                width: 100%;
+                height: 36px;
+                font-weight: 500;
+                font-size: 30px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                color: white;
+            }
+
+            .midview-main-tag-box {
+
+                max-width: 713px;
+                width: 100%;
+                height: 35px;
+                display: grid;
+                grid-template-columns: 90px 49px;
+                gap: 12px;
+                margin-bottom: 18px;
+
+                .midview-main-tag {
+                    height: 35px;
+                    border: 1px solid rgba(0, 124, 199, 1);
+                    background-color: rgba(18, 35, 46, 1);
+                    font-weight: 400;
+                    font-size: 16px;
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    color: white;
+                    text-align: center;
+                    padding: 5px;
+
+                }
+            }
+
+            .midview-main-contact-box {
+                width: 713px;
+                height: 88px;
+                background-color: #071620;
+                display: flex;
+                justify-content: space-evenly;
+                align-items: center;
+                margin-bottom: 36px;
+
+
+                .midview-main-contact-author-box {
+                    width: 205.67px;
+                    height: 56px;
+                    display: flex;
+                    justify-content: space-evenly;
+                    align-items: center;
+
+                    .midview-main-contact-author-avt {
+                        width: 56px;
+                        height: 56px;
+                        border-radius: 100%;
+                    }
+
+                    .midview-main-contact-author-info {
+                        width: 112px;
+                        height: 39px;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+
+                    }
+                }
+
+                .midview-main-contact-author-contact {
+                    width: 205.67px;
+                    height: 24px;
+                    display: flex;
+                    justify-content: space-evenly;
+
+                    .author-contact-icon {
+                        width: 24px;
+                        height: 24px;
+                        object-fit: cover;
+                    }
+                }
+
+                .midview-main-contact-author-contact {
+                    width: 205.67px;
+                    height: 24px;
+                }
+            }
+
+            .midview-main-comment-box {
+
+                width: 713px;
+                height: 24px;
+                display: flex;
+                align-items: center;
+                margin-bottom: 24px;
+
+                .midview-main-comment-icon {
+                    width: 24px;
+                    height: 24px;
+                    margin-right: 8px;
+                }
+            }
+
+            .midview-main-comment-info {
+                width: 713px;
+                height: 134px;
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 36px;
+
+                .midview-main-comment-info-avt {
+                    width: 64px;
+                    height: 64px;
+                    object-fit: cover;
+                    border-radius: 100%;
+                }
+
+                .midview-main-comment-info-textbox {
+                    width: 633px;
+                    height: 134px;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-between;
+
+
+                    .midview-main-comment-info-text1 {
+                        width: 120px;
+                        height: 24px;
+                        color: white;
+                        font-weight: 600;
+                        font-size: 20px;
+                        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                        margin: 0px;
+                    }
+
+                    .midview-main-comment-info-text2 {
+                        width: 633px;
+                        height: 102px;
+                        color: white;
+                        font-weight: 600;
+                        font-size: 13px;
+                        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                        margin: 0px;
+                    }
+                }
+            }
+
+            .midview-main-comment-field {
+                width: 713px;
+                height: 176px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                margin-bottom: 24px;
+
+                .midview-main-comment-field-title {
+                    width: 70px;
+                    height: 19px;
+                    font-weight: 500;
+                    font-size: 16px;
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    color: white;
+                    margin: 0px;
+
+                }
+
+                .midview-main-comment-field-input {
+                    width: 713px;
+                    height: 150px;
+                    padding-left: 16px;
+                    padding-top: 14px;
+                    background-color: #152836;
+
+
+                    .field-input {
+                        width: 160px;
+                        height: 19px;
+                        font-weight: 600;
+                        font-size: 16px;
+                        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                        color: #A9A9A9;
+                        margin: 0px;
+                    }
+                }
+
+            }
+
+            .midview-main-comment-button-field {
+                width: 713px;
+                height: 48px;
+                margin-bottom: 56px;
+
+                .midview-main-comment-button {
+                    width: 218px;
+                    height: 48px;
+                    background-color: #007CC7;
+                    border-radius: 3px;
+                    font-weight: 600;
+                    font-size: 15px;
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    color: white;
+                }
+            }
+
+            .midview-main-related-news-box {
+                width: 713px;
+                height: 562px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+
+                .midview-main-related-news-title {
+                    width: 230px;
+                    height: 43px;
+                    font-weight: 700;
+                    font-size: 36px;
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    color: white;
+
+                }
+
+                .related-news {
+                    width: 713px;
+                    height: 495px;
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 25px;
+
+                    .new-left-box {
+                        width: 344px;
+                        height: 495px;
+                        position: relative;
+                        background-color: #12232E;
+
+                        .new-left-box-img {
+                            width: 344px;
+                            height: 199px;
+                            object-fit: cover;
+
+                        }
+
+                        .news-left-date {
+                            position: absolute;
+                            top: 24px;
+                            left: 183px;
+                            width: 137px;
+                            height: 38px;
+                            background-color: #4DA8DA;
+                            font-weight: 600;
+                            font-size: 18px;
+                            border-radius: 3px;
+                            color: white;
+                            padding: 10px;
+                            text-align: center;
+
+                        }
+
+                        .new-left-box-news {
+                            width: 344px;
+                            height: 296.45px;
+                            display: flex;
+                            flex-direction: column;
+                            justify-content: space-evenly;
+                            align-items: center;
+
+
+                            .new-left-box-news-top {
+                                width: 296px;
+                                height: 113.45px;
+                                display: flex;
+                                flex-direction: column;
+                                justify-content: space-between;
+
+                                .new-left-box-news-top-text1 {
+                                    width: 296px;
+                                    height: 34px;
+                                    font-weight: 700;
+                                    font-size: 28px;
+                                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                                    color: #007CC7;
+                                    margin: 0px;
+                                }
+
+                                .new-left-box-news-top-text2 {
+                                    width: 296px;
+                                    height: 76px;
+                                    font-weight: 600;
+                                    font-size: 14px;
+                                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                                    color: white;
+                                    margin: 0px;
+                                }
+                            }
+
+                            .new-left-box-news-down {
+                                width: 296px;
+                                height: 99px;
+                                display: flex;
+                                flex-direction: column;
+                                justify-content: space-between;
+
+                                .new-left-box-news-down-tag {
+                                    width: 296px;
+                                    height: 35px;
+                                    display: grid;
+                                    grid-template-columns: 71px 77px;
+                                    gap: 12px;
+
+                                    .news-tag {
+                                        height: 35px;
+                                        border: 1px solid #007CC7;
+                                        font-weight: 400;
+                                        font-size: 16px;
+                                        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                                        color: white;
+                                        text-align: center;
+                                        padding: 5px;
+
+                                    }
+                                }
+
+                                .new-left-box-news-down-author {
+                                    width: 296px;
+                                    height: 48px;
+                                    display: flex;
+                                    align-items: center;
+
+                                    .news-author-info {
+                                        width: 166px;
+                                        height: 48px;
+                                        display: flex;
+                                        justify-content: space-between;
+                                        align-items: center;
+                                        margin-right: 36px;
+
+                                        .news-avt-author {
+                                            width: 48px;
+                                            height: 48px;
+                                            border-radius: 100%;
+                                            object-fit: cover;
+                                        }
+
+                                        .news-by-author {
+                                            width: 120px;
+                                            height: 17px;
+                                            font-weight: 600;
+                                            font-size: 14px;
+                                            color: #004A77;
+                                            text-align: center;
+                                            padding: 2px;
+                                        }
+                                    }
+
+                                    .news-comment {
+                                        width: 41px;
+                                        height: 24px;
+                                    }
+                                }
+
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+    }
+
+    .footer {
+        max-width: 1440px;
+        width: 100%;
+        height: 306px;
+        background-color: rgba(18, 35, 46, 1);
+
+        .footer-top {
+            position: relative;
+            max-width: 1440px;
+            width: 100%;
+            height: 85px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .footer-mid {
+            position: relative;
+            max-width: 1440px;
+            width: 100%;
+            height: 176px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            .menubottom {
+                max-width: 1059px;
+                width: 100%;
+                height: 104px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+                .aboutus {
+                    max-width: 80px;
+                    width: 100%;
+                    height: 103px;
+                    display: flex;
+                    justify-content: space-between;
+                    flex-direction: column;
+                }
+
+                .customerservice {
+                    max-width: 135px;
+                    width: 100%;
+                    height: 99px;
+                    align-items: start;
+                    display: flex;
+                    justify-content: space-between;
+                    flex-direction: column;
+                }
+
+                .address {
+                    max-width: 128px;
+                    width: 100%;
+                    height: 104px;
+                    align-items: start;
+                    display: flex;
+                    justify-content: space-between;
+                    flex-direction: column;
+
+                    .contact-social {
+                        max-width: 128px;
+                        width: 100%;
+                        height: 24px;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                    }
+                }
+
+                .menubottom-text {
+                    margin: 0px;
+                    max-width: 135px;
+                    width: 100%;
+                    height: 17px;
+                    font-weight: 600;
+                    font-size: 14px;
+                    color: white;
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                }
+
+                .menubottom-text1 {
+                    max-width: 135px;
+                    width: 100%;
+                    height: 68px;
+                    margin: 0px;
+                    font-weight: 600;
+                    font-size: 14px;
+                    color: white;
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                }
+            }
+        }
+
+        .footer-bottom {
+            max-width: 1440px;
+            width: 100%;
+            height: 45px;
+            align-items: start;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .menubottom-text2 {
+            max-width: 200px;
+            width: 100%;
+            height: 14px;
+            margin: 0px;
+            font-weight: 500;
+            font-size: 12px;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+    }
+}
