@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="photo\logoweb.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUTOHUNT - COMPARE CAR</title>
+    <link rel="stylesheet" href="CompareCar.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <img src="photo\logoinside.png" alt="Logo Car with AUTOHUNT text" style="max-width:117,63px ;height: 32px;">
+        <div class="navbar-menu">
+            <p class=navbar-menu-text> New Cars</p>
+            <p class=navbar-menu-text> Used Cars </p>
+            <p class=navbar-menu-text> Compare </p>
+            <p class=navbar-menu-text> Sell</p>
+            <div class="navbar-menu-article">
+                <p class=navbar-menu-text> Article</p>
+                <button
+                    style="width: 24px; height: 24px;padding: 0px;background-color: transparent;border: transparent;"><img
+                        src="photo\dropdown.png" alt="icon-dropdown"></button>
+            </div>
+        </div>
+        <div class="navbar-signinbox">
+            <div class="navbar-signinbox-signin">
+                <img src="photo\person.png" alt="person signin" style="width: 24px; height: 24px;padding: 0px">
+                <p class=navbar-menu-text> Sign In</p>
+            </div>
+            <div class="navbar-signinbox-language">
+
+                <img src="photo\Earth.png" alt="world language" style="width: 18px; height: 18px;padding: 0px">
+                <p class=navbar-menu-text> EN</p>
+                <button
+                    style="width: 24px; height: 24px;padding: 0px;background-color: transparent;border: transparent;"><img
+                        src="photo\dropdown.png" alt="icon-dropdown"></button>
+
+            </div>
+        </div>
+    </div>
+    <div class="header">
+        <p
+            style="color:white;font-weight: 600;font-size: 48px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;width: 300px;height: 58px;margin: 0px; ">
+            Compare Car</p>
+        <p
+            style="color:white;font-weight: 600;font-size: 18px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;width: 200px;height: 22px;margin: 0px; ">
+            Homepage - Compare</p>
+    </div>
+    <div class="midview">
+        <div class="midview-pickcar">
+            <div class="midview-pickcar-car1">
+                <div class="midview-pickcar-container">
+                    <img class="midview-pickcar-img" src="photo\car1.png" alt="">
+                    <div class="midview-pickcar-delete" style="display: none;"></div>
+                    <img class="midview-pickcar-delete-button" style="display: none;" src="photo\removebutton.png"
+                        alt="">
+                </div>
+                <div class="midview-pickcar-info">
+                    <div class="midview-pickcar-info-status">
+                        New
+                    </div>
+                    <div class="midview-pickcar-info-carname">
+                        Ford F-250 Super Duty
+                    </div>
+                    <div class="midview-pickcar-info-carprice">
+                        $82,098 - $92,050
+                    </div>
+                    <div class="midview-pickcar-info-carinfo">
+                        <div class="midview-pickcar-info-carinfo-box">
+                            <div class="box1">
+                                <img class="midview-pickcar-info-carinfo-box-img" src="photo\calendar.png" alt="">
+                                <p class="midview-pickcar-info-carinfo-box-text">2021</p>
+                            </div>
+                            <div class="box2">
+                                <img class="midview-pickcar-info-carinfo-box-img" src="photo\type.png" alt="">
+                                <p class="midview-pickcar-info-carinfo-box-text">Four-wheel Drive</p>
+                            </div>
+                        </div>
+                        <div class="midview-pickcar-info-carinfo-box">
+                            <div class="box1">
+                                <img class="midview-pickcar-info-carinfo-box-img" src="photo\fuel.png" alt="">
+                                <p class="midview-pickcar-info-carinfo-box-text">Diesel</p>
+                            </div>
+                            <div class="box2">
+                                <img class="midview-pickcar-info-carinfo-box-img" src="photo\capacity.png" alt="">
+                                <p class="midview-pickcar-info-carinfo-box-text">5</p>
+                            </div>
+                        </div>
+                    </div>
+                    <img style="justify-content: start;" src="photo\line.png" alt="">
+                    <div class="midview-pickcar-info-rating">
+                        <div class="midview-pickcar-info-rating-star">
+                            <img class="starfull" src="photo\starfull.png" alt="">
+                            <img class="starfull" src="photo\starfull.png" alt="">
+                            <img class="starfull" src="photo\starfull.png" alt="">
+                            <img class="starfull" src="photo\starfull.png" alt="">
+                            <img class="starfull" src="photo\starfull.png" alt="" style="display:none">
+                            <img class="starfull" src="photo\starblank.png" alt="" style="display:none">
+                            <img class="starfull" src="photo\starblank.png" alt="" style="display:none">
+                            <img class="starfull" src="photo\starblank.png" alt="" style="display:none">
+                            <img class="starfull" src="photo\starblank.png" alt="" style="display:none">
+                            <img class="starfull" src="photo\starblank.png" alt="">
+                        </div>
+                        <p class="midview-pickcar-info-rating-text">(12 Reviews)</p>
+                    </div>
+
+                </div>
+                <div class="midview-pickcar-add" style="display: none;">
+                    <img class="car_add" src="photo\caradd.png" alt="">
+                    <p class="text_add">Add car to compare</p>
+                </div>
+            </div>
+            <div class="midview-pickcar-car2">
+                <div class="midview-pickcar-container">
+                    <img class="midview-pickcar-img" src="photo\car2.png" alt="">
+                    <div class="midview-pickcar-delete"></div>
+                    <img class="midview-pickcar-delete-button" src="photo\removebutton.png" alt="">
+                </div>
+                <div class="midview-pickcar-info">
+                    <div class="midview-pickcar-info-status">
+                        New
+                    </div>
+                    <div class="midview-pickcar-info-carname">
+                        Honda Pilot Touring 7-Passenger
+                    </div>
+                    <div class="midview-pickcar-info-carprice">
+                        $43,735 - $44,560
+                    </div>
+                    <div class="midview-pickcar-info-carinfo">
+                        <div class="midview-pickcar-info-carinfo-box">
+                            <div class="box1">
+                                <img class="midview-pickcar-info-carinfo-box-img" src="photo\calendar.png" alt="">
+                                <p class="midview-pickcar-info-carinfo-box-text">2021</p>
+                            </div>
+                            <div class="box2">
+                                <img class="midview-pickcar-info-carinfo-box-img" src="photo\type.png" alt="">
+                                <p class="midview-pickcar-info-carinfo-box-text">All-wheel Drive</p>
+                            </div>
+                        </div>
+                        <div class="midview-pickcar-info-carinfo-box">
+                            <div class="box1">
+                                <img class="midview-pickcar-info-carinfo-box-img" src="photo\fuel.png" alt="">
+                                <p class="midview-pickcar-info-carinfo-box-text">Gasoline</p>
+                            </div>
+                            <div class="box2">
+                                <img class="midview-pickcar-info-carinfo-box-img" src="photo\capacity.png" alt="">
+                                <p class="midview-pickcar-info-carinfo-box-text">7</p>
+                            </div>
+                        </div>
+                    </div>
+                    <img style="justify-content: start;" src="photo\line.png" alt="">
+                    <div class="midview-pickcar-info-rating">
+                        <div class="midview-pickcar-info-rating-star">
+                            <img class="starfull" src="photo\starfull.png" alt="">
+                            <img class="starfull" src="photo\starfull.png" alt="">
+                            <img class="starfull" src="photo\starfull.png" alt="">
+                            <img class="starfull" src="photo\starfull.png" alt="">
+                            <img class="starfull" src="photo\starfull.png" alt="" style="display:none">
+                            <img class="starfull" src="photo\starblank.png" alt="" style="display:none">
+                            <img class="starfull" src="photo\starblank.png" alt="" style="display:none">
+                            <img class="starfull" src="photo\starblank.png" alt="" style="display:none">
+                            <img class="starfull" src="photo\starblank.png" alt="" style="display:none">
+                            <img class="starfull" src="photo\starblank.png" alt="">
+                        </div>
+                        <p class="midview-pickcar-info-rating-text">(12 Reviews)</p>
+                    </div>
+
+                </div>
+                <div class="midview-pickcar-add" style="display: none;">
+                    <img class="car_add" src="photo\caradd.png" alt="">
+                    <p class="text_add">Add car to compare</p>
+                </div>
+            </div>
+            <div class="midview-pickcar-car3">
+                <div class="midview-pickcar-container">
+                    <img class="midview-pickcar-img" src="photo\car2.png" alt="">
+                    <div class="midview-pickcar-delete"></div>
+                    <img class="midview-pickcar-delete-button" style="display: none;" src="photo\removebutton.png"
+                        alt="">
+                </div>
+                <div class="midview-pickcar-info">
+                    <div class="midview-pickcar-info-status">
+                        New
+                    </div>
+                    <div class="midview-pickcar-info-carname">
+                        Ford F-250 Super Duty
+                    </div>
+                    <div class="midview-pickcar-info-carprice">
+                        $82,098 - $92,050
+                    </div>
+                    <div class="midview-pickcar-info-carinfo">
+                        <div class="midview-pickcar-info-carinfo-box">
+                            <div class="box1">
+                                <img class="midview-pickcar-info-carinfo-box-img" src="photo\calendar.png" alt="">
+                                <p class="midview-pickcar-info-carinfo-box-text">2021</p>
+                            </div>
+                            <div class="box2">
+                                <img class="midview-pickcar-info-carinfo-box-img" src="photo\type.png" alt="">
+                                <p class="midview-pickcar-info-carinfo-box-text">Four-wheel Drive</p>
+                            </div>
+                        </div>
+                        <div class="midview-pickcar-info-carinfo-box">
+                            <div class="box1">
+                                <img class="midview-pickcar-info-carinfo-box-img" src="photo\fuel.png" alt="">
+                                <p class="midview-pickcar-info-carinfo-box-text">Diesel</p>
+                            </div>
+                            <div class="box2">
+                                <img class="midview-pickcar-info-carinfo-box-img" src="photo\capacity.png" alt="">
+                                <p class="midview-pickcar-info-carinfo-box-text">5</p>
+                            </div>
+                        </div>
+                    </div>
+                    <img style="justify-content: start;" src="photo\line.png" alt="">
+                    <div class="midview-pickcar-info-rating">
+                        <div class="midview-pickcar-info-rating-star">
+                            <img class="starfull" src="photo\starfull.png" alt="">
+                            <img class="starfull" src="photo\starfull.png" alt="">
+                            <img class="starfull" src="photo\starfull.png" alt="">
+                            <img class="starfull" src="photo\starfull.png" alt="">
+                            <img class="starfull" src="photo\starfull.png" alt="" style="display:none">
+                            <img class="starfull" src="photo\starblank.png" alt="" style="display:none">
+                            <img class="starfull" src="photo\starblank.png" alt="" style="display:none">
+                            <img class="starfull" src="photo\starblank.png" alt="" style="display:none">
+                            <img class="starfull" src="photo\starblank.png" alt="" style="display:none">
+                            <img class="starfull" src="photo\starblank.png" alt="">
+                        </div>
+                        <p class="midview-pickcar-info-rating-text">(12 Reviews)</p>
+                    </div>
+
+                </div>
+                <div class="midview-pickcar-add">
+                    <img class="car_add" src="photo\caradd.png" alt="">
+                    <p class="text_add">Add car to compare</p>
+                </div>
+            </div>
+        </div>
+        <div class="midview-generalinfo">
+            <div class="midview-droplistinfo-header">
+                <p class="midview-droplistinfo-header-text">General Info</p>
+                <button class="midview-droplistinfo-header-button"
+                    style="width: 34px; height: 34px;padding: 0px;background-color: transparent;border: transparent;"><img
+                        style="width: 34px; height: 34px" src="photo\dropup.png" alt="icon-dropup"></button>
+                <img style="justify-content: start; position :absolute; width: 1242px; bottom: 0px;"
+                    src="photo\line2.png" alt="">
+            </div>
+
+            <div class="midview-droplistinfo-bottom1" style="height: 218px;">
+                <div class="midview-droplistinfo-bottom-gray">
+                    Body Type
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">Pickup Truck</div>
+                    <div class="midview-droplistinfo-bottom-car2">SUV</div>
+                    <div class="midview-droplistinfo-bottom-car3">SUV</div>
+                </div>
+                <div class="midview-droplistinfo-bottom-gray">
+                    Exterior Color
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">Black</div>
+                    <div class="midview-droplistinfo-bottom-car2">Blue</div>
+                    <div class="midview-droplistinfo-bottom-car3">Blue</div>
+                </div>
+            </div>
+        </div>
+        <div class="midview-enginedetails">
+            <div class="midview-droplistinfo-header">
+                <p class="midview-droplistinfo-header-text">Engine Details</p>
+                <button class="midview-droplistinfo-header-button"
+                    style="width: 34px; height: 34px;padding: 0px;background-color: transparent;border: transparent;"><img
+                        style="width: 34px; height: 34px" src="photo\dropup.png" alt="icon-dropup"></button>
+                <img style="justify-content: start; position :absolute; width: 1242px; bottom: 0px;"
+                    src="photo\line2.png" alt="">
+            </div>
+
+            <div class="midview-droplistinfo-bottom2" style="height: 333px;">
+                <div class="midview-droplistinfo-bottom-gray">
+                    Mileage
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">788 km</div>
+                    <div class="midview-droplistinfo-bottom-car2">722 km</div>
+                    <div class="midview-droplistinfo-bottom-car3"></div>
+                </div>
+                <div class="midview-droplistinfo-bottom-gray">
+                    Transmission
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">Automatic</div>
+                    <div class="midview-droplistinfo-bottom-car2">Automatic</div>
+                    <div class="midview-droplistinfo-bottom-car3"></div>
+                </div>
+                <div class="midview-droplistinfo-bottom-gray">
+                    Engine Capacity
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">6700 cc</div>
+                    <div class="midview-droplistinfo-bottom-car2">3471 cc</div>
+                    <div class="midview-droplistinfo-bottom-car3">Blue</div>
+                </div>
+            </div>
+        </div>
+        <div class="midview-dimensiondetails">
+            <div class="midview-droplistinfo-header">
+                <p class="midview-droplistinfo-header-text">Dimension Details</p>
+                <button class="midview-droplistinfo-header-button"
+                    style="width: 34px; height: 34px;padding: 0px;background-color: transparent;border: transparent;"><img
+                        style="width: 34px; height: 34px" src="photo\dropup.png" alt="icon-dropup"></button>
+                <img style="justify-content: start; position :absolute; width: 1242px; bottom: 0px;"
+                    src="photo\line2.png" alt="">
+            </div>
+
+            <div class="midview-droplistinfo-bottom3" style="height: 448px;">
+                <div class="midview-droplistinfo-bottom-gray">
+                    Length
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">6350 mm</div>
+                    <div class="midview-droplistinfo-bottom-car2">4991 mm</div>
+                    <div class="midview-droplistinfo-bottom-car3"></div>
+                </div>
+                <div class="midview-droplistinfo-bottom-gray">
+                    Width
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">2689 mm</div>
+                    <div class="midview-droplistinfo-bottom-car2">1966 mm</div>
+                    <div class="midview-droplistinfo-bottom-car3"></div>
+                </div>
+                <div class="midview-droplistinfo-bottom-gray">
+                    Height
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">2014 mm</div>
+                    <div class="midview-droplistinfo-bottom-car2">1793 mm</div>
+                    <div class="midview-droplistinfo-bottom-car3"></div>
+                </div>
+                <div class="midview-droplistinfo-bottom-gray">
+                    Cargo Volume
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">1475 L</div>
+                    <div class="midview-droplistinfo-bottom-car2">1325 L</div>
+                    <div class="midview-droplistinfo-bottom-car3"></div>
+                </div>
+
+            </div>
+        </div>
+        <div class="midview-feature">
+            <div class="midview-droplistinfo-header">
+                <p class="midview-droplistinfo-header-text">Feature</p>
+                <button class="midview-droplistinfo-header-button"
+                    style="width: 34px; height: 34px;padding: 0px;background-color: transparent;border: transparent;"><img
+                        style="width: 34px; height: 34px" src="photo\dropup.png" alt="icon-dropup"></button>
+                <img style="justify-content: start; position :absolute; width: 1242px; bottom: 0px;"
+                    src="photo\line2.png" alt="">
+            </div>
+
+            <div class="midview-droplistinfo-bottom4" style="height: 812px;">
+                <div class="midview-droplistinfo-bottom-gray">
+                    Cruise Control
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">Optional</div>
+                    <div class="midview-droplistinfo-bottom-car2">Standard</div>
+                    <div class="midview-droplistinfo-bottom-car3"></div>
+                </div>
+                <div class="midview-droplistinfo-bottom-gray">
+                    Heated Seat
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">No</div>
+                    <div class="midview-droplistinfo-bottom-car2">Yes</div>
+                    <div class="midview-droplistinfo-bottom-car3"></div>
+                </div>
+                <div class="midview-droplistinfo-bottom-gray">
+                    Front Parking Sensor
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">No</div>
+                    <div class="midview-droplistinfo-bottom-car2">Yes</div>
+                    <div class="midview-droplistinfo-bottom-car3"></div>
+                </div>
+                <div class="midview-droplistinfo-bottom-gray">
+                    Bluetooth
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">Yes</div>
+                    <div class="midview-droplistinfo-bottom-car2">Yes</div>
+                    <div class="midview-droplistinfo-bottom-car3"></div>
+                </div>
+                <div class="midview-droplistinfo-bottom-gray">
+                    Sunroof
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">Yes</div>
+                    <div class="midview-droplistinfo-bottom-car2">Yes</div>
+                    <div class="midview-droplistinfo-bottom-car3"></div>
+                </div>
+                <div class="midview-droplistinfo-bottom-gray">
+                    Upholstery
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">Vinyl</div>
+                    <div class="midview-droplistinfo-bottom-car2">Leather</div>
+                    <div class="midview-droplistinfo-bottom-car3"></div>
+                </div>
+                <div class="midview-droplistinfo-bottom-gray">
+                    Other
+                </div>
+                <div class="midview-droplistinfo-bottom-black">
+                    <div class="midview-droplistinfo-bottom-car1">AC, Folding Rear Seats, Keyless Start, Sound System,
+                        Wifi, USB Port</div>
+                    <div class="midview-droplistinfo-bottom-car2">Power Steering, Alarm, Wifi, USB Port</div>
+                    <div class="midview-droplistinfo-bottom-car3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="midview-imageandvideo">
+            <div class="midview-droplistinfo-header">
+                <p class="midview-droplistinfo-header-text">Images & Video</p>
+                <button class="midview-droplistinfo-header-button"
+                    style="width: 34px; height: 34px;padding: 0px;background-color: transparent;border: transparent;"><img
+                        style="width: 34px; height: 34px" src="photo\dropup.png" alt="icon-dropup"></button>
+                <img style="justify-content: start; position :absolute; width: 1242px; bottom: 0px;"
+                    src="photo\line2.png" alt="">
+            </div>
+
+            <div class="midview-droplistinfo-bottom5">
+                <div class="midview-droplistinfo-bottom-gallery">
+                    <div class="midview-droplistinfo-bottom-gallery-box">
+                        <div class="midview-droplistinfo-bottom-gallery-img">
+                            <img class="gallery-img" src="photo\gallerycar1.png" alt="">
+                            <img class="gallery-img" src="photo\gallerycar2.png" alt="">
+                            <img class="gallery-img" src="photo\gallerycar3.png" alt="">
+                            <img class="gallery-img" src="photo\gallerycar4.png" alt="">
+                        </div>
+                        <p class="midview-droplistinfo-bottom-gallery-text">See more</p>
+                    </div>
+                    <div class="midview-droplistinfo-bottom-gallery-box">
+                        <div class="midview-droplistinfo-bottom-gallery-img">
+                            <img class="gallery-img" src="photo\gallerycar5.png" alt="">
+                            <img class="gallery-img" src="photo\gallerycar6.png" alt="">
+                            <img class="gallery-img" src="photo\gallerycar7.png" alt="">
+                            <img class="gallery-img" src="photo\gallerycar8.png" alt="">
+                        </div>
+                        <p class="midview-droplistinfo-bottom-gallery-text">See more</p>
+                    </div>
+
+                </div>
+                <div class="midview-droplistinfo-bottom-video">
+                    <div class="midview-droplistinfo-bottom-video-box">
+                        <img class="bottom-video" src="photo\videocar1.png" alt="">
+                        <div class="bottom-video-background"></div>
+                        <img class="bottom-video-button" src="photo\playbutton.png" alt="">
+                    </div>
+                    <div class="midview-droplistinfo-bottom-video-box">
+                        <img class="bottom-video" src="photo\videocar2.png" alt="">
+                        <div class="bottom-video-background"></div>
+                        <img class="bottom-video-button" src="photo\playbutton.png" alt="">
+                    </div>
+                </div>
+                <div class="midview-droplistinfo-bottom-link">
+                    <div class="midview-droplistinfo-bottom-link-box">
+                        <div class="midview-droplistinfo-bottom-link-text">
+                            <p class="bottom-text">Video Link</p>
+                            <img class="bottom-link" src="photo\videoarrow.png" alt="">
+                        </div>
+                    </div>
+                    <div class="midview-droplistinfo-bottom-link-box">
+                        <div class="midview-droplistinfo-bottom-link-text">
+                            <p class="bottom-text">Video Link</p>
+                            <img class="bottom-link" src="photo\videoarrow.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="midview-vehiclehistory">
+            <div class="midview-droplistinfo-header">
+                <p class="midview-droplistinfo-header-text">Vehicle History</p>
+                <button class="midview-droplistinfo-header-button"
+                    style="width: 34px; height: 34px;padding: 0px;background-color: transparent;border: transparent;"><img
+                        style="width: 34px; height: 34px" src="photo\dropup.png" alt="icon-dropup"></button>
+                <img style="justify-content: start; position :absolute; width: 1242px; bottom: 0px;"
+                    src="photo\line2.png" alt="">
+            </div>
+
+            <div class="midview-droplistinfo-bottom6">
+                <div class="midview-droplistinfo-bottom-vehicle-history">
+                    <div class="midview-droplistinfo-bottom-vehicle-history-box">
+                        <div class="midview-droplistinfo-bottom-vehicle-history-text">
+                            <p class="bottom-vehicle-history-text">Vehicle History</p>
+                            <img class="bottom-vehicle-history-link" src="photo\videoarrow.png" alt="">
+                        </div>
+                        <div class="midview-droplistinfo-bottom-vehicle-history-text">
+                            <p class="bottom-vehicle-history-text">Vehicle History</p>
+                            <img class="bottom-vehicle-history-link" src="photo\videoarrow.png" alt="">
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <div class="footer">
+        <div class="footer-top">
+            <img src="photo\logoinside.png" alt="Logo Car with AUTOHUNT text" style="max-width:138px ;height: 37px;">
+            <img style="justify-content: start; position :absolute; width: 1396px; bottom: 0px;" src="photo\line3.png"
+                alt="">
+        </div>
+        <div class="footer-mid">
+            <img style="justify-content: start; position :absolute; width: 1396px; bottom: 0px;" src="photo\line3.png"
+                alt="">
+            <div class="menubottom">
+                <div class="aboutus">
+                    <p class="menubottom-text">ABOUT US</p>
+                    <p class="menubottom-text">FAQ</p>
+                    <p class="menubottom-text">CONTACT</p>
+
+                </div>
+                <div class="customerservice">
+                    <p class="menubottom-text">CUSTOMER SERVICE</p>
+                    <p class="menubottom-text">info@car.com</p>
+                    <p class="menubottom-text">240-865-3730</p>
+                </div>
+                <div class="address">
+                    <p class="menubottom-text1">3926 Calvin Street,
+                        Baltimore, Maryland,
+                        21201,
+                        United State</p>
+                    <div class="contact-social">
+                        <img style="width: 24px;height: 24px;" src="photo\fb.png" alt="">
+                        <img style="width: 24px;height: 24px;" src="photo\insta.png" alt="">
+                        <img style="width: 24px;height: 24px;"src="photo\youtube.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="menubottom-text2">2021 Autohunt. All Rights reserved</p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
